@@ -1,5 +1,11 @@
 # escudo-repos
 
+![escudo-repos — attack → blocked, methods private](docs/demo.gif)
+
+**Methods kept private. Results shown. Attacked by my own red team.**  
+📊 **[Robustness & Cybersecurity Evidence →](EVIDENCE.md)** — Flags and **corrects** planted agent-instructions in a copy — never edits your originals. 18/18 tests, 10 red-team cases. Built to EU AI Act Art. 15 / Annex IV and mapped to OWASP, NIST, MITRE ATLAS, ISO/IEC. Every number measured.
+
+
 Scans a folder of downloaded repositories for agent-instruction injection, invisible
 characters and high-risk instructions (remote access, credential theft, `curl | bash`,
 data exfiltration), and can write corrected copies to a separate output folder. It never
